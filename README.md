@@ -1,95 +1,62 @@
-# JARVIS — Desktop Voice Automation & AI Systems Playground
+# JARVIS — Legacy Desktop Automation Research
 
-A Windows-focused experimental repository for exploring **voice-driven desktop automation, tool orchestration, local/cloud AI components, memory systems, web control, and ESP32 integration**.
+This repository preserves an earlier Windows-focused exploration of **voice automation, desktop control, tool orchestration, memory, browser interaction, and ESP32 integration**.
 
-> **Project status:** research/learning prototype. This repository contains multiple experiments at different maturity levels. It is **not presented as an enterprise-grade assistant, AGI system, or production-ready autonomous agent**.
+> **Status:** legacy research/learning repository. It is no longer the primary representation of my autonomous-systems work and is not presented as a production assistant, AGI system, or fully integrated autonomous agent.
 
-## Recruiter summary
+## Why this repository remains public
 
-The most concrete, minimal implementation in this repository is `simple_voice_assistant.py`: a speech/keyword-driven Windows automation utility using speech recognition, text-to-speech, and explicit command mappings.
+JARVIS documents an earlier stage of my work and the engineering lessons that led to a more disciplined architecture. The useful parts are the concrete automation experiments and the retrospective record of where large agent architectures became difficult to verify.
 
-The larger `app/`, `agent/`, `memory/`, `tools/`, `web_dashboard/`, and MCU directories are architecture experiments that explore how a more capable assistant could be structured. Their presence should not be interpreted as proof that every subsystem is fully integrated, production-tested, or deployed 24/7.
+For my current executive-runtime and autonomous-systems work, see:
 
-## What this repository demonstrates
+**[Universal Brain](https://github.com/VivekVRobo/universal-brain)**
 
-- Python desktop automation and subprocess control
-- voice input and text-to-speech integration
-- intent/command routing experiments
-- browser and GUI automation experiments
-- SQLite/vector-memory prototypes
-- WebSocket/dashboard experiments
-- ESP32 integration concepts and firmware experiments
-- permission, audit, and tool-orchestration architecture ideas
-- extensive documentation exploring system-design trade-offs
+## Concrete implementation
 
-## Minimal voice assistant
-
-Install the lightweight dependencies and run:
+The clearest runnable implementation here is `simple_voice_assistant.py`, a speech/keyword-driven Windows automation utility using speech recognition, text-to-speech, and explicit command mappings.
 
 ```bash
 pip install -r simple_requirements.txt
 python simple_voice_assistant.py
 ```
 
-The implementation uses explicit command mappings rather than pretending keyword automation is general intelligence.
+It supports small explicit automation tasks such as opening applications, system/time commands, volume control, and scripted actions.
 
-Example command categories include:
+## Experimental areas
 
-- opening desktop applications
-- system/time commands
-- volume controls
-- simple scripted actions
+The repository also contains experiments around:
 
-See [`simple_voice_assistant.py`](simple_voice_assistant.py) for the implementation.
+- Python desktop automation and subprocess control;
+- speech input and text-to-speech;
+- intent and command routing;
+- browser and GUI automation;
+- SQLite/vector-memory prototypes;
+- WebSocket/dashboard experiments;
+- ESP32 integration concepts;
+- permission, audit, and tool-orchestration ideas.
 
-## Larger architecture experiments
+These modules have different maturity levels and should not be interpreted as one production-tested integrated system.
 
-The repository also contains a broader modular design:
+## What this repository does not claim
 
-```text
-app/              application entry points
-input/            keyboard / microphone input experiments
-stt/              speech-to-text integration
-router/           intent-routing experiments
-agent/            planner / policy / orchestration experiments
-tools/            OS, browser and GUI automation tools
-memory/           SQLite / vector-memory experiments
-tts/              text-to-speech integration
-mcu_bridge/       serial communication with microcontrollers
-ui/               desktop UI experiments
-web_dashboard/    browser/mobile control experiments
-esp32_firmware/   ESP32 integration experiments
-```
+- AGI or human-level reasoning;
+- production reliability;
+- enterprise security certification;
+- verified 24/7 deployment;
+- complete hardware validation;
+- that every documented subsystem is integrated simultaneously.
 
-These modules are useful as a **systems-design and integration playground**, but maturity varies by subsystem.
+## Engineering takeaway
 
-## What is *not* claimed
+This project reinforced a principle that now guides my newer work: **architecture should not outrun evidence**. Small explicit automation paths are often easier to reason about, test, and trust than broad agent claims.
 
-This repository does **not** claim:
+## Historical documentation
 
-- artificial general intelligence
-- human-level reasoning
-- autonomous production reliability
-- enterprise security certification
-- verified 24/7 deployment
-- complete hardware validation of every MCU concept
-- that all documented architecture paths are integrated simultaneously
-
-## Engineering lessons
-
-The main lesson from this project is that assistant architecture can become complex much faster than the underlying task requires. A small explicit automation tool is often more useful and easier to verify than an oversized "agent" stack.
-
-The repository is therefore intentionally kept as both:
-
-1. a **minimal useful automation implementation**, and
-2. a **record of larger architecture experiments and lessons learned**.
-
-## Related documentation
-
-- [`HONEST_README.md`](HONEST_README.md) — retrospective on what is practical vs over-engineered
-- [`ARCHITECTURE.md`](ARCHITECTURE.md) — broader system architecture experiment
+- [`HONEST_README.md`](HONEST_README.md) — retrospective on practical vs over-engineered parts
+- [`ARCHITECTURE.md`](ARCHITECTURE.md) — broader architecture experiment
 - [`GETTING_STARTED.md`](GETTING_STARTED.md) — setup notes
-- [`AGI_RESEARCH_PATH.md`](AGI_RESEARCH_PATH.md) — long-term learning/research notes, not product claims
+- [`AGI_RESEARCH_PATH.md`](AGI_RESEARCH_PATH.md) — historical research notes, not product claims
 
 ## License
 
