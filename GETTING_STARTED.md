@@ -1,5 +1,7 @@
 # Getting Started with JARVIS Desktop AI
 
+> Historical setup notes for the larger experimental architecture. This is not a verified installation guide for an integrated assistant. For the smaller Windows voice-command script and its current dependency list, use the [README quick start](README.md#concrete-implementation) instead.
+
 ## 🚀 Zero to Running in 10 Minutes
 
 This guide will get JARVIS up and running as fast as possible.

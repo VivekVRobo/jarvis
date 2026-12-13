@@ -16,12 +16,17 @@ For my current executive-runtime and autonomous-systems work, see:
 
 The clearest runnable implementation here is `simple_voice_assistant.py`, a speech/keyword-driven Windows automation utility using speech recognition, text-to-speech, and explicit command mappings.
 
-```bash
-pip install -r simple_requirements.txt
-python simple_voice_assistant.py
+On Windows, from the repository root in PowerShell:
+
+```powershell
+python -m venv venv
+.\venv\Scripts\python.exe -m pip install -r simple_requirements.txt
+.\venv\Scripts\python.exe simple_voice_assistant.py
 ```
 
-It supports small explicit automation tasks such as opening applications, system/time commands, volume control, and scripted actions.
+A working microphone and text-to-speech device are needed. Speech recognition uses local Whisper with the `base` model; the first transcription may download model weights. The minimal script does not require a cloud LLM API key. Try `what time` first; press Ctrl+C to exit.
+
+Opening applications depends on their availability on Windows. Volume commands additionally require the standalone NirCmd utility on PATH; it is not installed by pip. The current script does not check NirCmd's exit status, so a spoken confirmation alone is not proof that the volume changed.
 
 ## Experimental areas
 
